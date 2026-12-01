@@ -1902,5 +1902,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-P834": {
+        "date": "2026-12-01",
+        "model": "G531GT",
+        "status": "RECEIVED",
+        "customer": "PRADEEP SAPRA",
+        "phone": "9205338852",
+        "board_id": "",
+        "problem": "CPU SHORT",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
