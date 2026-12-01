@@ -1916,5 +1916,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-S280": {
+        "date": "2026-12-01",
+        "model": "A2779",
+        "status": "RECEIVED",
+        "customer": "SATVIK JI",
+        "phone": "8800722230",
+        "board_id": "",
+        "problem": "DEAD",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
