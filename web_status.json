@@ -1738,15 +1738,15 @@
     "JLC-N295": {
         "date": "2026-10-31",
         "model": "ASPIRE A715-79G",
-        "status": "REPAIRED",
+        "status": "DELIVERED",
         "customer": "NIKHIL JOSHI AGRA",
         "phone": "8439573265",
         "board_id": "ACER",
         "problem": "GPU PROBLEM",
-        "date_delivered": "",
-        "version": 3,
+        "date_delivered": "2026-12-02",
+        "version": 4,
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
-        "warranty_end": "",
+        "warranty_end": "2027-01-01",
         "job_type": "LAPTOP"
     },
     "JLC-A180": {
