@@ -1930,5 +1930,19 @@
         "accessories": "",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-T398": {
+        "date": "2026-12-03",
+        "model": "ASUS",
+        "status": "RECEIVED",
+        "customer": "TILAK SAH",
+        "phone": "9971246384",
+        "board_id": "",
+        "problem": "PCH",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, Battery, Keyboard, Touchpad, Wi-Fi",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
