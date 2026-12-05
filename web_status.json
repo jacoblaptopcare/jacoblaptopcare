@@ -1948,15 +1948,15 @@
     "JLC-P627": {
         "date": "2026-12-05",
         "model": "X415DA",
-        "status": "REPAIRED",
+        "status": "DELIVERED",
         "customer": "PRABHAAT KUMAR",
         "phone": "9718864860",
         "board_id": "X415DA",
         "problem": "MOTHERBOARD CHANGE",
-        "date_delivered": "",
-        "version": 2,
+        "date_delivered": "2026-12-05",
+        "version": 3,
         "accessories": "",
-        "warranty_end": "",
+        "warranty_end": "2027-01-04",
         "job_type": "LAPTOP"
     }
 }
