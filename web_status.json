@@ -1972,5 +1972,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-A269": {
+        "date": "2026-12-16",
+        "model": "LOQ",
+        "status": "RECEIVED",
+        "customer": "ABHIJEET KUMAR",
+        "phone": "9821277797",
+        "board_id": "LA-N221P",
+        "problem": "HM SAHORT",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
