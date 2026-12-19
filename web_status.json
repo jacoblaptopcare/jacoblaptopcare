@@ -1986,5 +1986,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-Y954": {
+        "date": "2026-12-19",
+        "model": "N22C1",
+        "status": "RECEIVED",
+        "customer": "YAKSH LUCKNOW",
+        "phone": "84418828187",
+        "board_id": "N22C1",
+        "problem": "CPU SHORT",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
