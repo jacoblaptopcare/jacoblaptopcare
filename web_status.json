@@ -1962,15 +1962,15 @@
     "JLC-M749": {
         "date": "2026-12-10",
         "model": "HP 255 G8",
-        "status": "REPAIRED",
+        "status": "DELIVERED",
         "customer": "MANSI",
         "phone": "8218384952",
         "board_id": "",
         "problem": "SLOW",
-        "date_delivered": "",
-        "version": 2,
+        "date_delivered": "2026-12-19",
+        "version": 3,
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
-        "warranty_end": "",
+        "warranty_end": "2027-01-18",
         "job_type": "LAPTOP"
     },
     "JLC-A269": {
