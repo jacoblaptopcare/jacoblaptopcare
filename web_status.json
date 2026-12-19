@@ -2000,5 +2000,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-A994": {
+        "date": "2026-12-19",
+        "model": "MSI THIN 15",
+        "status": "RECEIVED",
+        "customer": "ANISH CHODRHI",
+        "phone": "8527007894",
+        "board_id": "",
+        "problem": "GPU PROBLAM",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
