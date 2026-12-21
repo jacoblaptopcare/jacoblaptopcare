@@ -2014,5 +2014,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-P366": {
+        "date": "2026-12-21",
+        "model": "FX506LH",
+        "status": "RECEIVED",
+        "customer": "PREET KARAM SINGH",
+        "phone": "9650284829",
+        "board_id": "BKXD",
+        "problem": "FAN NOT WORKING",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
