@@ -2042,5 +2042,19 @@
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-V842": {
+        "date": "2026-12-24",
+        "model": "PREDATOR HELIOS 300",
+        "status": "RECEIVED",
+        "customer": "VIVEK KUMAR",
+        "phone": "9289242179",
+        "board_id": "HELIOS",
+        "problem": "",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "Battery, Keyboard, Touchpad, Charger",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
