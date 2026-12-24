@@ -2018,13 +2018,13 @@
     "JLC-P366": {
         "date": "2026-12-21",
         "model": "FX506LH",
-        "status": "RECEIVED",
+        "status": "REPAIRED",
         "customer": "PREET KARAN SINGH",
         "phone": "9650284829",
         "board_id": "BKXD",
         "problem": "FAN NOT WORKING",
         "date_delivered": "",
-        "version": 2,
+        "version": 3,
         "accessories": "RAM, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
