@@ -2004,13 +2004,13 @@
     "JLC-A994": {
         "date": "2026-12-19",
         "model": "MSI THIN 15",
-        "status": "RECEIVED",
+        "status": "WAITING PARTS",
         "customer": "ANISH CHAUDHRY",
         "phone": "8527007894",
         "board_id": "",
         "problem": "GPU PROBLAM",
         "date_delivered": "",
-        "version": 3,
+        "version": 4,
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
