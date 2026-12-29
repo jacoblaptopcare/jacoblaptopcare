@@ -2032,13 +2032,13 @@
     "JLC-D616": {
         "date": "2026-12-23",
         "model": "HP GAMING 15 EC",
-        "status": "RECEIVED",
+        "status": "DELIVERED",
         "customer": "DEV BISHNOI",
         "phone": "8955184747",
         "board_id": "G3E",
         "problem": "",
-        "date_delivered": "",
-        "version": 1,
+        "date_delivered": "2026-12-29",
+        "version": 2,
         "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
