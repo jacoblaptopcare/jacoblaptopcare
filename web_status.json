@@ -1920,13 +1920,13 @@
     "JLC-S280": {
         "date": "2026-12-01",
         "model": "A2779",
-        "status": "RECEIVED",
+        "status": "WAITING PARTS",
         "customer": "SATVIK JI",
         "phone": "8800722230",
         "board_id": "",
         "problem": "DEAD",
         "date_delivered": "",
-        "version": 1,
+        "version": 2,
         "accessories": "",
         "warranty_end": "",
         "job_type": "LAPTOP"
