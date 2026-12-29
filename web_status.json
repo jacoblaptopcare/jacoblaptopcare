@@ -1864,13 +1864,13 @@
     "JLC-R313": {
         "date": "2026-11-19",
         "model": "RAM DDR4 RAM DDR5",
-        "status": "RECEIVED",
+        "status": "DIAGNOSING",
         "customer": "RAVI KAR",
         "phone": "9891555126",
         "board_id": "",
         "problem": "",
         "date_delivered": "",
-        "version": 1,
+        "version": 2,
         "accessories": "RAM",
         "warranty_end": "",
         "job_type": "LAPTOP"
