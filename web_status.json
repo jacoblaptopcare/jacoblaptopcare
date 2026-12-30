@@ -2056,5 +2056,19 @@
         "accessories": "Battery, Keyboard, Touchpad, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-A663": {
+        "date": "2026-12-30",
+        "model": "SWORD-15",
+        "status": "RECEIVED",
+        "customer": "AJAY SHARMA",
+        "phone": "7015571616",
+        "board_id": "",
+        "problem": "GRPPHIC NOT DETECT",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
