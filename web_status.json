@@ -2070,5 +2070,19 @@
         "accessories": "RAM, Battery, Keyboard, Touchpad, Wi-Fi, Charger",
         "warranty_end": "",
         "job_type": "LAPTOP"
+    },
+    "JLC-P962": {
+        "date": "2027-01-02",
+        "model": "FX566LH",
+        "status": "RECEIVED",
+        "customer": "PUNEET",
+        "phone": "9818240124",
+        "board_id": "",
+        "problem": "GHIRAFIC ESU",
+        "date_delivered": "",
+        "version": 1,
+        "accessories": "RAM, SSD/HDD, Battery, Keyboard, Touchpad, Wi-Fi",
+        "warranty_end": "",
+        "job_type": "LAPTOP"
     }
 }
